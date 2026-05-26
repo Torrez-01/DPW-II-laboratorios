@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITPM - Lab 3: Estado Academico</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f1f5f9;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 90vh;
+        }
+        .badge-container {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
+            width: 350px;
+        }
+        .estado-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: #eab308;
+            color: white;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="badge-container">
+        <h3>Kardex de Calificaciones</h3>
+        <div id="app">Consultando base de datos académica...</div>
+    </div>
+    <script type="module" src="./resumenestudiantes.ts"></script>
+</body>
+</html>

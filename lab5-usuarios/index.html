@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITPM - Lab 5: Auditoria de Usuarios</title>
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            background: #fafafa;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+        }
+        .box {
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #e4e4e7;
+            width: 100%;
+            max-width: 480px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+        }
+        h2 {
+            color: #7c3aed;
+            margin-top: 0;
+            border-bottom: 2px solid #f4f4f5;
+            padding-bottom: 8px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+            font-size: 1.1em;
+            line-height: 1.8;
+        }
+        li {
+            padding: 8px 12px;
+            background: #f9fafb;
+            border-radius: 4px;
+            margin-bottom: 6px;
+            border-left: 3px solid #7c3aed;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h2>🗄️ Consola de Administracion DB - PostgreSQL</h2>
+        <div id="app">Ejecutando consulta relacional...</div>
+    </div>
+    <script type="module" src="./filtrousuarios.ts"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITPM - Lab 1: Promedio Ponderado</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            width: 100%;
+            max-width: 400px;
+        }
+        h2 {
+            color: #1e3a8a;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 10px;
+            margin-top: 0;
+        }
+        .resultado {
+            margin-top: 20px;
+            padding: 15px;
+            background: #ecfdf5;
+            border-left: 5px solid #10b981;
+            border-radius: 4px;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #e5e7eb;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>Control de Notas ITPM</h2>
+        <p><strong>Curso:</strong> 25-200N</p>
+        <p><strong>Estudiante:</strong> Orlando Flores Ticona</p>
+       
+        <div id="app">Cargando datos del sistema...</div>
+    </div>
+    <script type="module" src="./promedio.ts"></script>
+</body>
+</html>

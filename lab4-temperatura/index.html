@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITPM - Lab 4: Convertidor Termico</title>
+    <style>
+        body {
+            font-family: monospace;
+            background: #0f172a;
+            color: #38bdf8;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .ticker {
+            background: #1e293b;
+            border: 2px solid #38bdf8;
+            padding: 20px;
+            border-radius: 6px;
+            width: 360px;
+        }
+        h2 {
+            color: #38bdf8;
+            margin-top: 0;
+        }
+        .resultado {
+            color: #10b981;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .marquesina {
+            background: #0ea5e9;
+            border: 2px solid #38bdf8;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 16px;
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body>
+    <div class="ticker">
+        <h2>🌡️ Modulo de Instrumentacion Digital</h2>
+        <div id="app" class="marquesina">Sincronizando sensores analogicos...</div>
+    </div>
+    <script type="module" src="./convertidor.ts"></script>
+</body>
+</html>

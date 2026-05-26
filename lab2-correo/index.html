@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITPM - Lab 2: Validador de Correos</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f8fafc;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .panel {
+            background: white;
+            width: 100%;
+            max-width: 450px;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+        }
+        h2 {
+            color: #0f172a;
+            margin-top: 0;
+            border-bottom: 2px solid #f1f5f9;
+            padding-bottom: 10px;
+        }
+        .permitido {
+            color: #10b981;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .rechazado {
+            color: #ef4444;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        .info {
+            color: #64748b;
+            font-size: 0.9em;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="panel">
+        <h2>🔒 Control de Seguridad Informatica ITPM</h2>
+        <label class="info">Ingrese su correo institucional</label>
+        <input id="emailInput" type="email" placeholder="usuario@itpm.edu.bo" style="width:100%;padding:8px;margin-top:8px;border:1px solid #e2e8f0;border-radius:4px">
+        <button id="validateBtn" style="margin-top:10px;padding:8px 12px;border-radius:4px;background:#0ea5a0;color:white;border:none;cursor:pointer">Validar</button>
+        <div id="app">Cargando validador de credenciales...</div>
+    </div>
+    <script type="module" src="./validcorreo.ts"></script>
+</body>
+</html>
